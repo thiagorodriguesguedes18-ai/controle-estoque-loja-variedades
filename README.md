@@ -15,3 +15,6 @@ O usuário direto do sistema é o proprietário da Loja de Variedades, responsá
 - Registrar entradas e saídas de estoque.
 - Consultar as quantidades disponíveis.
 - Destacar produtos que atingirem o estoque mínimo.
+## Estado do projeto
+
+Este repositório está em fase de implementação. As funcionalidades serão marcadas como concluídas após serem desenvolvidas e testadas.
