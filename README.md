@@ -6,3 +6,6 @@ O sistema tem como objetivo facilitar o controle de produtos e a consulta do cat
 ## Problema atendido
 
 O registro manual de entradas e saídas pode dificultar a consulta das quantidades disponíveis e gerar divergências no estoque.
+## Público-alvo
+
+O usuário direto do sistema é o proprietário da Loja de Variedades, responsável pelo cadastro de produtos e pelo acompanhamento do estoque.
