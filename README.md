@@ -9,3 +9,9 @@ O registro manual de entradas e saídas pode dificultar a consulta das quantidad
 ## Público-alvo
 
 O usuário direto do sistema é o proprietário da Loja de Variedades, responsável pelo cadastro de produtos e pelo acompanhamento do estoque.
+## Funcionalidades previstas para o MVP
+
+- Cadastrar e consultar produtos.
+- Registrar entradas e saídas de estoque.
+- Consultar as quantidades disponíveis.
+- Destacar produtos que atingirem o estoque mínimo.
